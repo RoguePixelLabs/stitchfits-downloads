@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.228",
-  "bytes": 124794368,
-  "sha256": "2141ddbc099887548cafd24360a1ca320c0d79c6b03c8ac1372cbb99ffc7db6c",
-  "notes": "Faster saved-design loading and stitch generation, improved holes and Satin underlay, and smoother editing. Save your work, then restart to update."
+  "version": "0.2.229",
+  "bytes": 124810240,
+  "sha256": "4adbfdf6ed436c891ffd73d45da91bc23396dd9c9a03f39f2e78313de2908ac5",
+  "notes": "Faster saved-design loading, improved Run-to-underlay joins, and new Satin/Raised Satin outline choices. Save your work, then restart to update."
 }
