@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.236",
-  "bytes": 125755392,
-  "sha256": "2e66e1a61d0777f76f2de1907a3dde31dd80ab3572e25d473c56943257addfd1",
-  "notes": "Improved Tatami finishing and concealed travel, with slower playback for inspection. Save your work, then restart to update."
+  "version": "0.2.237",
+  "bytes": 125763584,
+  "sha256": "36488c23b105be0e24e1ef6480d8c554bd158d2d7ee7a38b9b97040ef3e35b23",
+  "notes": "Improved Tatami routing around holes and branches, with slower playback for inspection. Save your work, then restart to update."
 }
