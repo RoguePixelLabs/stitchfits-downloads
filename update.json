@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.242",
-  "bytes": 125792256,
-  "sha256": "882be74ca2fc9b96b6d227718fafb85d78f6692e245d447f5c1efb2243de7a64",
-  "notes": "Improved Satin holes and smoother Tatami underlay connections with fewer unnecessary cuts. Save your work, then restart to update."
+  "version": "0.2.243",
+  "bytes": 125794304,
+  "sha256": "23e6dc311d6722ebc9dcfbd875c330a6f2fbc10812a14b2af0d71a40f1d035d0",
+  "notes": "Cleaner Satin cutout edges and more reliable large update downloads. Includes slower playback. Save your work, then restart to update."
 }
