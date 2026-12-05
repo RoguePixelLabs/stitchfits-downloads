@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.235",
-  "bytes": 125741568,
-  "sha256": "e9475c55b7cd0dc4f054ab473a642a850e8bf519316df5e42d719494001afaef",
-  "notes": "Improved Tatami start/end routing with fewer unnecessary jumps and cuts, plus previous speed improvements and slower playback. Save your work, then restart to update."
+  "version": "0.2.236",
+  "bytes": 125755392,
+  "sha256": "2e66e1a61d0777f76f2de1907a3dde31dd80ab3572e25d473c56943257addfd1",
+  "notes": "Improved Tatami finishing and concealed travel, with slower playback for inspection. Save your work, then restart to update."
 }
