@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.237",
-  "bytes": 125763584,
-  "sha256": "36488c23b105be0e24e1ef6480d8c554bd158d2d7ee7a38b9b97040ef3e35b23",
-  "notes": "Improved Tatami routing around holes and branches, with slower playback for inspection. Save your work, then restart to update."
+  "version": "0.2.238",
+  "bytes": 125780480,
+  "sha256": "8174cf685820fd68f0a8f5ba40e9b07e88257fcaf4d0e2ed1b5314a9ee475729",
+  "notes": "Improved Satin and Tatami endpoint routing with fewer unnecessary jumps and cuts. Save your work, then restart to update."
 }
