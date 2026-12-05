@@ -4,7 +4,7 @@
 **Free embroidery digitizing software for Windows.** Create stitch designs from drawings, logos, or lettering. See how the design will sew, then export a file for your embroidery machine.
 
 <!-- tester-download:start -->
-[**Install StitchFits v0.2.236 for Windows**](https://github.com/RoguePixelLabs/stitchfits-downloads/releases/download/v0.2.236/StitchFits-Setup-v0.2.236-Windows-x64.exe) · [Portable ZIP](https://github.com/RoguePixelLabs/stitchfits-downloads/releases/download/v0.2.236/Stitchfits-Testers-v0.2.236-Windows-x64.zip) · [Release notes](https://github.com/RoguePixelLabs/stitchfits-downloads/releases/tag/v0.2.236)
+[**Install StitchFits v0.2.237 for Windows**](https://github.com/RoguePixelLabs/stitchfits-downloads/releases/download/v0.2.237/StitchFits-Setup-v0.2.237-Windows-x64.exe) · [Portable ZIP](https://github.com/RoguePixelLabs/stitchfits-downloads/releases/download/v0.2.237/Stitchfits-Testers-v0.2.237-Windows-x64.zip) · [Release notes](https://github.com/RoguePixelLabs/stitchfits-downloads/releases/tag/v0.2.237)
 <!-- tester-download:end -->
 
 ## Install or update
@@ -52,7 +52,7 @@ Tell us what you tried, what you expected, and what happened. Include your Stitc
 Stitchfits is free and open source under GPL-3.0-or-later.
 
 <!-- tester-source:start -->
-[Download the matching source for v0.2.236](https://github.com/RoguePixelLabs/stitchfits-downloads/releases/download/v0.2.236/Stitchfits-Source-v0.2.236.zip).
+[Download the matching source for v0.2.237](https://github.com/RoguePixelLabs/stitchfits-downloads/releases/download/v0.2.237/Stitchfits-Source-v0.2.237.zip).
 <!-- tester-source:end -->
 
 ## Auto digitizing and photo tools
