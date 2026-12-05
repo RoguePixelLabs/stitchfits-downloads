@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.241",
-  "bytes": 125789696,
-  "sha256": "64483ebc71299e90f03b86a7e4deeb6a7aa60cb46c2704d4f9a1b4f8046f9530",
-  "notes": "Improved Satin endpoint handling and underlay preparation. Includes slower stitch playback. Save your work, then restart to update."
+  "version": "0.2.242",
+  "bytes": 125792256,
+  "sha256": "882be74ca2fc9b96b6d227718fafb85d78f6692e245d447f5c1efb2243de7a64",
+  "notes": "Improved Satin holes and smoother Tatami underlay connections with fewer unnecessary cuts. Save your work, then restart to update."
 }
