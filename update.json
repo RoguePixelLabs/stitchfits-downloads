@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.239",
-  "bytes": 125794304,
-  "sha256": "85fc275b6efd4d86a8463066e5aeb02e45bfdb964c007a3ee7f3fa6fc9b9eea1",
-  "notes": "Improved curved Satin shapes and underlay coverage checks, with slower stitch playback. Save your work, then restart to update."
+  "version": "0.2.240",
+  "bytes": 125788672,
+  "sha256": "7344b8aa7cdfa1713332002406c46cca0c5d6776433e1c28b3d7e2d13c2332a9",
+  "notes": "Improved covered-underlay routing checks; includes slower playback and recent loading fixes. Save your work, then restart to update."
 }
