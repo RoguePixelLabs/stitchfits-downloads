@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.231",
-  "bytes": 124822528,
-  "sha256": "014efb09d5b92918e1626a831255c6a46da75c6d36158968bf1a27fa6f4834c8",
-  "notes": "Improved Tatami underlay connections with fewer avoidable stops in affected shapes. Includes slower stitch playback. Save your work, then restart to update."
+  "version": "0.2.232",
+  "bytes": 125729280,
+  "sha256": "8341c9e718e5efaaf4df00e1282978b46ce8d5f307751fb92b059cc9a66fc3d2",
+  "notes": "Improved Tatami fill and underlay routing with fewer avoidable jumps and trims. Includes slower playback for inspection. Save your work, then restart to update."
 }
