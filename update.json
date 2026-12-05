@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.234",
-  "bytes": 125737472,
-  "sha256": "cf3b57f4715e2c03e588a118df8ef1114824f71cbb12e2ba0f778dced2ffba92",
-  "notes": "Improved complex fills with fewer unnecessary jumps and trims. Includes previous speed improvements and slower playback. Save your work, then restart to update."
+  "version": "0.2.235",
+  "bytes": 125741568,
+  "sha256": "e9475c55b7cd0dc4f054ab473a642a850e8bf519316df5e42d719494001afaef",
+  "notes": "Improved Tatami start/end routing with fewer unnecessary jumps and cuts, plus previous speed improvements and slower playback. Save your work, then restart to update."
 }
