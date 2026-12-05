@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.238",
-  "bytes": 125780480,
-  "sha256": "8174cf685820fd68f0a8f5ba40e9b07e88257fcaf4d0e2ed1b5314a9ee475729",
-  "notes": "Improved Satin and Tatami endpoint routing with fewer unnecessary jumps and cuts. Save your work, then restart to update."
+  "version": "0.2.239",
+  "bytes": 125794304,
+  "sha256": "85fc275b6efd4d86a8463066e5aeb02e45bfdb964c007a3ee7f3fa6fc9b9eea1",
+  "notes": "Improved curved Satin shapes and underlay coverage checks, with slower stitch playback. Save your work, then restart to update."
 }
