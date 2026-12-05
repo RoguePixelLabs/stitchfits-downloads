@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.233",
-  "bytes": 125720576,
-  "sha256": "afaee86fe7925ed1a50e099db5a3c5d776261cbf7e52f9d76b25ab3199822c98",
-  "notes": "Faster stitch generation with existing Tatami routing improvements and slower playback for inspection. Save your work, then restart to update."
+  "version": "0.2.234",
+  "bytes": 125737472,
+  "sha256": "cf3b57f4715e2c03e588a118df8ef1114824f71cbb12e2ba0f778dced2ffba92",
+  "notes": "Improved complex fills with fewer unnecessary jumps and trims. Includes previous speed improvements and slower playback. Save your work, then restart to update."
 }
