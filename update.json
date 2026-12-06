@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.243",
-  "bytes": 125794304,
-  "sha256": "23e6dc311d6722ebc9dcfbd875c330a6f2fbc10812a14b2af0d71a40f1d035d0",
-  "notes": "Cleaner Satin cutout edges and more reliable large update downloads. Includes slower playback. Save your work, then restart to update."
+  "version": "0.2.244",
+  "bytes": 125908480,
+  "sha256": "b04af73fa8922c91de897e8a73d227f3b680dac8327d0d394de30b261722fff5",
+  "notes": "Improved underlay connections with fewer unnecessary jumps, plus wide-Satin and export fixes. Includes slower playback. Save your work, then restart to update."
 }
