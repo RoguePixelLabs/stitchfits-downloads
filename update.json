@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.244",
-  "bytes": 125908480,
-  "sha256": "b04af73fa8922c91de897e8a73d227f3b680dac8327d0d394de30b261722fff5",
-  "notes": "Improved underlay connections with fewer unnecessary jumps, plus wide-Satin and export fixes. Includes slower playback. Save your work, then restart to update."
+  "version": "0.2.245",
+  "bytes": 125929984,
+  "sha256": "e4eca9e50da176c0df835005aeab626a62da0ca578cd84b5de36b57839b63439",
+  "notes": "Smoother Satin underlay connections with fewer unnecessary jumps and cuts. Includes slower playback for inspection. Save your work, then restart to update."
 }
