@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.246",
-  "bytes": 126752256,
-  "sha256": "507b1ffe8aae453193c10b2d25c5f05362f1e654f8efa4c8b6fff5592eaa8019",
-  "notes": "Improved Satin underlay, Tatami travel and short stitch handling. Save your work, then restart to update."
+  "version": "0.2.247",
+  "bytes": 126858752,
+  "sha256": "80befd8a84853c15c2582aae1bf6e0522de9fe337962b4a98384a31a77976a8b",
+  "notes": "Improved Tatami sequencing with fewer unnecessary jumps and cuts, and more reliable Run starts. Save your work, then restart to update."
 }
