@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.247",
-  "bytes": 126858752,
-  "sha256": "80befd8a84853c15c2582aae1bf6e0522de9fe337962b4a98384a31a77976a8b",
-  "notes": "Improved Tatami sequencing with fewer unnecessary jumps and cuts, and more reliable Run starts. Save your work, then restart to update."
+  "version": "0.2.248",
+  "bytes": 126910464,
+  "sha256": "7902b5507dd67134ac9a431f72f889113400431f69b9a4036b1464fef06bf671",
+  "notes": "Faster complex Tatami generation and fewer unnecessary jumps and cuts in guided fills. Save your work, then restart to update."
 }
