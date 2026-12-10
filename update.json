@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.245",
-  "bytes": 125929984,
-  "sha256": "e4eca9e50da176c0df835005aeab626a62da0ca578cd84b5de36b57839b63439",
-  "notes": "Smoother Satin underlay connections with fewer unnecessary jumps and cuts. Includes slower playback for inspection. Save your work, then restart to update."
+  "version": "0.2.246",
+  "bytes": 126752256,
+  "sha256": "507b1ffe8aae453193c10b2d25c5f05362f1e654f8efa4c8b6fff5592eaa8019",
+  "notes": "Improved Satin underlay, Tatami travel and short stitch handling. Save your work, then restart to update."
 }
