@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.248",
-  "bytes": 126910464,
-  "sha256": "7902b5507dd67134ac9a431f72f889113400431f69b9a4036b1464fef06bf671",
-  "notes": "Faster complex Tatami generation and fewer unnecessary jumps and cuts in guided fills. Save your work, then restart to update."
+  "version": "0.2.249",
+  "bytes": 126928896,
+  "sha256": "6f198543963ce44a946ecc1fbecd3599d02e91237eab99dc4a6ea326043e4c92",
+  "notes": "Fewer unnecessary jumps and cuts in guided Tatami fills, including supported cutout designs. Save your work, then restart to update."
 }
