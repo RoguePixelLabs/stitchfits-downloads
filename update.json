@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.252",
-  "bytes": 126974976,
-  "sha256": "929ed736b00b4ac41c83887b7acd1eab9a58312f04fca06b0b98a674f548c9ca",
-  "notes": "Faster stitch generation and underlay checking for complex designs. Save your work, then restart to update."
+  "version": "0.2.253",
+  "bytes": 126983168,
+  "sha256": "dd243fa1cdd1729d964f501912ea58fa23447d9c16d21357a8895f1692b136a1",
+  "notes": "Improved automatic joins and Satin underlay checking. Save your work, then restart to update."
 }
