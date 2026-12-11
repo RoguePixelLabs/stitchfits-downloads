@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.250",
-  "bytes": 126941184,
-  "sha256": "9e9f50b49fedd82fc0b07abf1328a64bab100e9afe7603434130229aefe8ccec",
-  "notes": "Improved Tatami cutout routing and closer automatic joins between fills. Save your work, then restart to update."
+  "version": "0.2.251",
+  "bytes": 126952448,
+  "sha256": "4051a5ae4f756d3e1deecaebbff6af4fac07bf958afef8a523baf8f7600f501b",
+  "notes": "Improved automatic joins into angled Tatami fills while preserving underlay and fill stitching. Save your work, then restart to update."
 }
