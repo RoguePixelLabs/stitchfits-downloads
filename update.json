@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.257",
-  "bytes": 127038976,
-  "sha256": "29cafbc8e503b1baad1a499b4a14471b07011ce64ec4bd33954443b6bdd1b265",
-  "notes": "Improved Tatami routing in larger designs and safer recovery during stitch generation. Save your work, then restart to update."
+  "version": "0.2.258",
+  "bytes": 127056384,
+  "sha256": "d2a2be890bfb27693e2a7bda7730e9413821d4416e8bb85cbe01ff67b92752ce",
+  "notes": "Improved Satin routing in larger designs and safer stitch-engine recovery. Save your work, then restart to update."
 }
