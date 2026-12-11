@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.251",
-  "bytes": 126952448,
-  "sha256": "4051a5ae4f756d3e1deecaebbff6af4fac07bf958afef8a523baf8f7600f501b",
-  "notes": "Improved automatic joins into angled Tatami fills while preserving underlay and fill stitching. Save your work, then restart to update."
+  "version": "0.2.252",
+  "bytes": 126974976,
+  "sha256": "929ed736b00b4ac41c83887b7acd1eab9a58312f04fca06b0b98a674f548c9ca",
+  "notes": "Faster stitch generation and underlay checking for complex designs. Save your work, then restart to update."
 }
