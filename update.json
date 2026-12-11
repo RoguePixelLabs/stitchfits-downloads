@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.249",
-  "bytes": 126928896,
-  "sha256": "6f198543963ce44a946ecc1fbecd3599d02e91237eab99dc4a6ea326043e4c92",
-  "notes": "Fewer unnecessary jumps and cuts in guided Tatami fills, including supported cutout designs. Save your work, then restart to update."
+  "version": "0.2.250",
+  "bytes": 126941184,
+  "sha256": "9e9f50b49fedd82fc0b07abf1328a64bab100e9afe7603434130229aefe8ccec",
+  "notes": "Improved Tatami cutout routing and closer automatic joins between fills. Save your work, then restart to update."
 }
