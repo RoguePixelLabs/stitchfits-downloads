@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.253",
-  "bytes": 126983168,
-  "sha256": "dd243fa1cdd1729d964f501912ea58fa23447d9c16d21357a8895f1692b136a1",
-  "notes": "Improved automatic joins and Satin underlay checking. Save your work, then restart to update."
+  "version": "0.2.254",
+  "bytes": 127008768,
+  "sha256": "ae582332e0afee1ad934affc88748f5507be14be85c7949aaf1d161621202235",
+  "notes": "Improved Satin underlay routing and needle landings. Save your work, then restart to update."
 }
