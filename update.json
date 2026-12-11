@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.255",
-  "bytes": 127018496,
-  "sha256": "f82f4fa5a04a0a715c04a939d8892bf59f30429d29306fba572c080a8207174f",
-  "notes": "Improved Tatami-to-Satin joins with fewer cuts on eligible designs. Save your work, then restart to update."
+  "version": "0.2.256",
+  "bytes": 127025664,
+  "sha256": "1ade7583eb9779c68fd78f78145839dce846c267142e4649dbe4ef331d97a138",
+  "notes": "Improved automatic joins and covered travel between fill objects. Save your work, then restart to update."
 }
