@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.259",
-  "bytes": 127072768,
-  "sha256": "505ff1b253c308ec13c5388600638046c627c1904c3e3d2852d2e8c91b8ce6ee",
-  "notes": "Improved Satin routing with fewer avoidable cuts and safer stitch generation. Save your work, then restart to update."
+  "version": "0.2.260",
+  "bytes": 127079936,
+  "sha256": "aadf778d869df323d1096a39541b5d6ab24e5bc514a6efd29f38ec8109ec39f5",
+  "notes": "Improved Satin routing, short-travel checks and preview reuse after saving older designs. Save your work, then restart to update."
 }
