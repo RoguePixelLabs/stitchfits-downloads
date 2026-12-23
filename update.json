@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.260",
-  "bytes": 127079936,
-  "sha256": "aadf778d869df323d1096a39541b5d6ab24e5bc514a6efd29f38ec8109ec39f5",
-  "notes": "Improved Satin routing, short-travel checks and preview reuse after saving older designs. Save your work, then restart to update."
+  "version": "0.2.261",
+  "bytes": 127143936,
+  "sha256": "2a3ae83820f647c48da83add9e1736af3e1acd2d9d689ccf3e2617d5ab1d1ea0",
+  "notes": "Improved Satin entry and departure routing and reduced repeated work during route comparisons. Save open projects before restarting to update."
 }
