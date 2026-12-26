@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.261",
-  "bytes": 127143936,
-  "sha256": "2a3ae83820f647c48da83add9e1736af3e1acd2d9d689ccf3e2617d5ab1d1ea0",
-  "notes": "Improved Satin entry and departure routing and reduced repeated work during route comparisons. Save open projects before restarting to update."
+  "version": "0.2.262",
+  "bytes": 127193600,
+  "sha256": "a343dd930abb15798fd3ec1517ae19fb7e8f1602a475eb5b3f45ec8c6a7fcc19",
+  "notes": "New jump and trim counts, quick view controls and improved Tatami routing. Five known routing issues remain, including short stitches and extra jumps. Review the sequence before sewing. Save open work before restarting."
 }
