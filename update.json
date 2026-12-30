@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "0.2.263",
-  "bytes": 127220736,
-  "sha256": "1f0bd629249a8795ad346e66b9f60a17569f5903b4b350c5307639dcbbdec210",
-  "notes": "Safer Windows single-hoop Batch Export protects existing machine files and reports on tested failures. Use an empty local folder. Known routing and underlay issues remain. Review output and save work before restarting."
+  "version": "0.2.264",
+  "bytes": 127332352,
+  "sha256": "51eb90e34bf6de336780c21603bd667295641a812463a4330e0a943b884acdfb",
+  "notes": "Improved Single Run starts and movement review, underlay recipe preservation, Library opening and Photo Reef feedback. Some starts, curves, routing and underlay issues remain. Check exported files. Save work before restarting."
 }
